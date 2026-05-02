@@ -3,6 +3,7 @@ class TaskList:
         self.tasks = []
 
     def add_task(self, task_name):
-        self.tasks += task_name
+        self.tasks.append(task_name)
 
-        
+    def remove_task(self, index):
+        self.tasks.remove(self.tasks[index])
