@@ -3,7 +3,9 @@ from TaskList import *
 def Test_Task_List():
     test_clear_list()
     test_add_remove_task()
+    test_complete_task()
 
+    
 def test_clear_list():
     task_list = TaskList()
 
