@@ -1,10 +1,14 @@
+from TaskList import *
+
 def Test_Task_List():
     task_list = TaskList()
 
-    task_list.add_task("Do the dishes tonight.")
+    task_list.add_task("Do the dishes tonight")
+    task_list.add_task("Take Out the trash")
 
-    for t in task_list.tasks:
-        print(t)
+    task_list.remove_task(0)
+    
+    print(task_list.tasks)
     
 
 
