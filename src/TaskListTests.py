@@ -5,7 +5,14 @@ def Test_Task_List():
     test_add_remove_task()
     test_complete_task()
 
-    
+def test_remove_task_exception():
+    task_list = TaskList()
+
+    try:
+        task_list.remove_task()
+    except IndexError: print("PASSED: Caught IndexError")
+    else: print("FAILED: No exception raised")
+
 def test_clear_list():
     task_list = TaskList()
 
