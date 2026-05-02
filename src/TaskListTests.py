@@ -1,18 +1,8 @@
 from TaskList import *
 
 def Test_Task_List():
-    task_list = TaskList()
-
-    task_list.add_task("Do the dishes tonight")
-    task_list.add_task("Take Out the trash")
-
-    task_list.remove_task(0)
-
-    task_list.add_task("Mow the lawn")
-
-    task_list.clear_list()
-    
-    print(task_list.tasks)
+    test_clear_list()
+    test_add_remove_task()
 
 def test_clear_list():
     task_list = TaskList()
@@ -26,6 +16,17 @@ def test_clear_list():
     if len(task_list.tasks) == 0: print("PASSED: tested clear_list")
     else: print("FAILED: tested clear list")
 
+def test_add_remove_task():
+    task_list = TaskList()
 
+    task_list.add_task("Do the dishes tonight")
+    task_list.add_task("Take Out the trash")
+
+    task_list.remove_task(0)
+
+    
+    
+    if task_list.tasks[0] == "Take Out the trash": print("PASSED: added and removed tasks")
+    else: print("FAILED: added and removed tasks")
 
 Test_Task_List()
