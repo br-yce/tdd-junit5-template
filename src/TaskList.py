@@ -7,3 +7,6 @@ class TaskList:
 
     def remove_task(self, index):
         self.tasks.remove(self.tasks[index])
+
+    def clear_tasks(self):
+        self.tasks = []
