@@ -24,9 +24,18 @@ def test_add_remove_task():
 
     task_list.remove_task(0)
 
-    
-    
     if task_list.tasks[0] == "Take Out the trash": print("PASSED: added and removed tasks")
     else: print("FAILED: added and removed tasks")
+
+
+def test_complete_task():
+    task_list = TaskList()
+    task_list.add_task("a")
+    task_list.add_task("b")
+
+    task_list.complete_task(0)
+
+    if task_list.tasks[0] == "b": print("PASSED: completed a task")
+    else: print("FAILED: completing a task")
 
 Test_Task_List()
