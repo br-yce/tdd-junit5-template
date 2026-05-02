@@ -1,3 +1,11 @@
-def TestInititalization():
+def Test_Task_List():
     task_list = TaskList()
-    print(task_list.tasks)
+
+    task_list.add_task("Do the dishes tonight.")
+
+    for t in task_list.tasks:
+        print(t)
+    
+
+
+Test_Task_List()
